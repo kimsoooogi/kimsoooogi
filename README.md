@@ -50,6 +50,7 @@ class kimsoooogi:
 
 | 기간 | 프로젝트 | 설명 | 스택 | 구분 |
 |:---:|---|---|---|:---:|
+| 2026.05 | 📚 **[바이브 코딩] Book Discogs** | 알라딘 API 기반 도서 검색 · asyncio 병렬 수집 · 완전 async 스택 (FastAPI + SQLAlchemy) | `FastAPI` `SQLAlchemy` `asyncio` `pytest` | 개인 |
 | 2026.04 | 😴 **[바이브 코딩] 졸음운전 방지 시스템** | MediaPipe 기반 실시간 졸음 감지 · 3단계 상태 머신 · 판별 신뢰도 90%+ | `Python` `MediaPipe` `OpenCV` | 개인 |
 | 2024.11 | 🎨 **어조 대응형 AI 음성비서 [두부]** | 음성 어조 분류 정확도 94% · FastAPI 비동기 파이프라인 · 응답 지연 40% 단축 | `Python` `FastAPI` `Whisper` `GPT-4` `librosa` | 팀 |
 | 2024.06 | 🚌 **졸음운전 방지 시스템 기획·설계** | 특허 분석 · 시장 조사 기반 멀티모달 아키텍처 기획 | `Market Research` `System Architecture` | 팀 |
