@@ -2,23 +2,9 @@
 
 # Hello, World!
 
-**데이터로 사용자 경험을 바꾸는 IT 엔지니어를 목표로 합니다.**
-
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sg990926@gmail.com)
 
 </div>
-
----
-
-## 🧠 About Me
-
-```python
-class kimsoooogi:
-    def __init__(self):
-        self.education  = "상명대학교 휴먼지능정보공학과 (부전공: 문헌정보학)"
-        self.interests  = ["현장밀착형", "사용자 중심 개발"]
-        self.motto      = "개발 과정에서 항상 사용자의 입장을 생각합니다."
-```
 
 ---
 
